@@ -14,13 +14,7 @@
 # COMMAND ----------
 
 # MAGIC %md
-# MAGIC 1. Import Libraries
-# MAGIC
-
-# COMMAND ----------
-
-# MAGIC %md
-# MAGIC
+# MAGIC #Import Libraries
 
 # COMMAND ----------
 
