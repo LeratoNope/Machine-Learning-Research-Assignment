@@ -80,7 +80,6 @@ The dataset contains information about Titanic passengers, including demographic
 - Seaborn
 - Scikit-learn
 - Jupyter Notebook
-- Git
 - GitHub
 
 ---
@@ -95,19 +94,6 @@ The dataset contains information about Titanic passengers, including demographic
 - Statistical Analysis
 - Python Programming
 - Data Transformation
-
----
-
-## 📂 Project Structure
-
-```text
-Machine-Learning-Data-Preparation/
-│
-├── README.md
-├── Machine_Learning_Assignment.ipynb
-├── research_notes/
-└── datasets/
-```
 
 ---
 
